@@ -6,6 +6,10 @@ plugins {
 android {
     namespace 'com.projectreverse.scdownloader'
     compileSdk 35
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
     defaultConfig {
         applicationId 'com.projectreverse.scdownloader'
         minSdk 26
